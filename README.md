@@ -1,5 +1,13 @@
 # General
 
+> [!IMPORTANT]
+> **Constellation is no longer actively maintained by Edgeless Systems.**
+> 
+> This project is no longer receiving updates or support from Edgeless Systems. The repository remains available for archival purposes and community use.
+> New development continues in Contrast, which provides workload-level confidential computing using Confidential Containers.
+> 👉 https://github.com/edgelesssys/contrast
+
+
 This repo holds the necessary helm charts to deploy the [Zalando Postgres operator](https://github.com/zalando/postgres-operator), [MinIO operator](https://operator.min.io/) and [Mattermost operator](https://docs.mattermost.com/install/install-kubernetes.html).
 Other tools that are installed are cert-manager, external-dns and nginx-ingress.
 
